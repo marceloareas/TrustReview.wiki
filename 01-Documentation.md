@@ -18,12 +18,12 @@ Descreveremos aqui as entidades e as funcionalidades associadas.
 
 ## 2.1 User
 
-Um `user` pode consistir de um usuário sem cadastro (visitante) ou com cadastro (`standart` e `admin`, ambos identificados pela classe *enumeration* na [Imagem 1](#Imagem1)). Sendo um usuário sem cadastro **nada** será persisitido no banco de dados **nem** este poderá executar a maior parte das funcionalidades, com exceção de **pesquisar** e **cadastrar uma conta**. Sendo um usuário com cadastro este terá persisitido no banco:
+Um `user` pode consistir de um usuário sem cadastro (visitante) ou com cadastro (`standard` e `admin`, ambos identificados pela classe *enumeration* na [Imagem 1](#Imagem1)). Sendo um usuário sem cadastro **nada** será persisitido no banco de dados **nem** este poderá executar a maior parte das funcionalidades, com exceção de **pesquisar** e **cadastrar uma conta**. Sendo um usuário com cadastro este terá persisitido no banco:
 
 - `name`: nome do usuário;
 - `email`: email do usuário;
 - `password`: senha do usuário;
-- `userType`: Tipo de usuário, padrão será o `standart`.
+- `userType`: Tipo de usuário, padrão será o `standard`.
 
 Além disto, ele poderá pesquisar, atualizar senha e nome de sua conta, registrar Tag's no software, manter uma review por produto, avaliar outras review's como sendo útil ou não útil e por fim, manter um produto.
 
@@ -76,4 +76,4 @@ Uma `tag` é um rótulo que categoriza um `product`, desta forma o mesmo pode te
 
 ### 2.4.1 Regras
 
-- Uma `tag` pode ser criada por um `user` `standart`, um `user` `admin` irá avaliar se é uma categoria válida.
+- Uma `tag` pode ser criada por um `user` `standard`, um `user` `admin` irá avaliar se é uma categoria válida.
