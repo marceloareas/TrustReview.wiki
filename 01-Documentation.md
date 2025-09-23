@@ -2,9 +2,9 @@
 
 Foi elaborado, utilizando a ferramenta UML, diagramas de Classe e de Casos de Uso para detalhar o funcionamento do negócio e as funcionalidades existentes. Segue abaixo as imagens:
 
-<p style="text-align: center"><a id="Imagem1">Imagem (1). Diagrama de Classe</a></p>
+<p style="text-align: center"><a id="Imagem1">Imagem (1). Diagrama do modelo lógico do banco de dados</a></p>
 
-![Diagrama de Classe](Diagramas/Diagrama%20de%20Classe.png)
+![Diagrama de Classe](Diagramas/Diagrama%20modelo%20logico%20do%20banco%20de%20dados.png)
 
 <p style="text-align: center"><a id="Imagem2">Imagem (2). Diagrama de Casos de Uso</a></p>
 
@@ -43,8 +43,8 @@ Uma `review` consiste numa avaliação feita por um `user` sobre **um** `product
 - `pros`: Lista dos prós daquele `product`;
 - `cons`: Lista dos contras daquele `product`;
 - `rating`: Avaliação em formato de estrela;
-- `isUsefull`: Contador que indica quantos outros `user`'s acharam aquela `review` boa;
-- `notUsefull`: Contador que indica quantos outros `user`'s acharam aquela `review` ruim;
+- `likes`: Contador que indica quantos outros `user`'s acharam aquela `review` boa;
+- `dislikes`: Contador que indica quantos outros `user`'s acharam aquela `review` ruim;
 - `createdAt`: Data de criação desta `review`;
 - `updatedAt`: Data de edição desta `review`.
 
