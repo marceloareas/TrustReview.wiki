@@ -84,7 +84,7 @@ WIP
 
 ## 4. Documentação Backend
 
-Para mais informações técnicas, siga [as intruções de instalação](03-Instalation.md) e depois na pasta `/backend` execute:
+Para mais informações técnicas, siga [as intruções de instalação](https://github.com/marceloareas/TrustReview/wiki/03-Instalation) e depois na pasta `/backend` execute:
 
 ```bash
 mvn javadoc:javadoc
