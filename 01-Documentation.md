@@ -86,6 +86,8 @@ WIP
 
 Para mais informações técnicas, siga [as intruções de instalação](03-Instalation.md) e depois na pasta `/backend` execute:
 
-> mvn javadoc:javadoc
+```bash
+mvn javadoc:javadoc
+```
 
 Na pasta `/backend/target/site/apidocs` encontre o arquivo `index.html` para ver toda a documentação do backend.

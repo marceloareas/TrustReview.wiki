@@ -13,7 +13,11 @@ Para rodar o projeto siga o exemplo do `.env.example` na pasta `/backend`, para 
 Por fim, rode o comando abaixo na pasta `/backend`:
 
 #### Para construir os containers necessários:
-> docker compose up --build
+```bash
+docker compose up --build
+```
 
 #### Para destruir todos os containers:
-> docker compose down -v
+```bash
+docker compose down -v
+```
