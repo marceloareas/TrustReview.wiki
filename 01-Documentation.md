@@ -77,3 +77,15 @@ Uma `tag` é um rótulo que categoriza um `product`, desta forma o mesmo pode te
 ### 2.4.1 Regras
 
 - Uma `tag` pode ser criada por um `user` `standard`, um `user` `admin` irá avaliar se é uma categoria válida.
+
+## 3. Documentação Frontend
+
+WIP
+
+## 4. Documentação Backend
+
+Para mais informações técnicas, siga [as intruções de instalação](03-Instalation.md) e depois na pasta `/backend` execute:
+
+> mvn javadoc:javadoc
+
+Na pasta `/backend/target/site/apidocs` encontre o arquivo `index.html` para ver toda a documentação do backend.
