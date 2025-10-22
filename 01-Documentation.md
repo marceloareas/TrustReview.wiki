@@ -91,3 +91,8 @@ mvn javadoc:javadoc
 ```
 
 Na pasta `/backend/target/site/apidocs` encontre o arquivo `index.html` para ver toda a documentação do backend.
+
+Além disto, enquanto há a execução do projeto, pode-se verificar os endpoints com as documentações e formatos esperados para o uso correto da API via Swagger:
+```
+http://localhost:8080/swagger-ui/index.html
+```
