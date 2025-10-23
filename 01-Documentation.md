@@ -98,7 +98,6 @@ http://localhost:8080/swagger-ui/index.html#/
 ```
 
 Abaixo, imagens referentes à estas documentações:
-<img width="956" height="207" alt="image" src="https://github.com/user-attachments/assets/d7569102-e55c-4cb9-b1cd-06b3e9471a21" />
 <img width="1551" height="827" alt="image" src="https://github.com/user-attachments/assets/217dafe0-b4b0-486f-9120-c459d2279e9e" />
 <img width="1504" height="810" alt="image" src="https://github.com/user-attachments/assets/91e64f62-fb3f-4aab-9226-fa736b5c6033" />
 <img width="1466" height="882" alt="image" src="https://github.com/user-attachments/assets/c8adb396-6695-4c88-8b30-7706e3223099" />
