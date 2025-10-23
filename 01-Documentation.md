@@ -106,7 +106,8 @@ Exemplo da documentação do endpoint de avaliações, suas respostas e schema e
 <img width="1177" height="942" alt="image" src="https://github.com/user-attachments/assets/a85f3aad-1753-43b3-871e-fc945632aae6" />
 <img width="1181" height="695" alt="image" src="https://github.com/user-attachments/assets/1228dd67-ad54-4d4e-b023-355e44787603" />
 
+Ademais, algumas imagens da documentação referente ao código, após a execução do comando supracitado.
 
+<img src="./Screenshots/overview.PNG" />
 
-
-
+<img src="./Screenshots/productController.PNG" />
