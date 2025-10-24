@@ -80,7 +80,38 @@ Uma `tag` é um rótulo que categoriza um `product`, desta forma o mesmo pode te
 
 ## 3. Documentação Frontend
 
-WIP
+- Para visualizar a documentação completa do Frontend, siga os passos abaixo:
+
+Acesse a pasta /frontend do projeto.
+
+Instale as dependências necessárias com:
+- npm install
+
+Em seguida, execute o comando para gerar a documentação:
+
+npm run docs
+
+Esta documentação inclui:
+
+- Estrutura de pastas e organização dos módulos;
+
+- Descrição dos principais componentes React e seus props;
+
+- Exemplo de uso dos hooks personalizados;
+
+- Fluxos de navegação e renderização condicional por rotas;
+
+- Guia de estilização com Material UI (MUI);
+
+- Exemplos de integração com a API através de Axios e interfaces genéricas.
+
+Abaixo, seguem algumas imagens ilustrando a documentação e a interface das principais páginas do sistema:
+
+<img width="1591" height="799" alt="image" src="https://github.com/user-attachments/assets/db7c28fb-6ff6-4d00-8ef1-e022ff71a894" />
+<img width="1920" height="1000" alt="image" src="https://github.com/user-attachments/assets/4b038300-0292-47d6-b92e-e660252846cc" />
+<img width="1920" height="1000" alt="image" src="https://github.com/user-attachments/assets/86d42d64-06a7-47b3-93ba-5e0b5281d387" />
+<img width="1920" height="1000" alt="image" src="https://github.com/user-attachments/assets/ab6b2920-d8b5-4cfd-a4a4-3d64ecd4cf7b" />
+<img width="1920" height="1000" alt="image" src="https://github.com/user-attachments/assets/94b37074-b19e-455e-85b9-d149f7dbb7d2" />
 
 ## 4. Documentação Backend
 
