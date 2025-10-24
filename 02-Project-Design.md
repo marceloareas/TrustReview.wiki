@@ -12,7 +12,7 @@ Na Home Page um usuário pode buscar um produto para ver suas reviews ou fazer u
 
 Após buscar um produto na tela inicial, os produtos encontrados irão aparecer, sendo possível selecionar um desses produtos para ver mais informações.
 
-<img width="419" height="858" alt="image" src="https://github.com/user-attachments/assets/4f2c12cc-8a42-48ea-a3a0-19693d0b57fd" />
+<img width="447" height="904" alt="image" src="https://github.com/user-attachments/assets/b834e832-92e0-4f54-9d5f-742f204a11ec" />
 
 
 ## 1.3 Página de informação de produto
@@ -46,12 +46,3 @@ Ao clicar em um botão de review o usuário pode colocar informações como come
 Caso o usuário não encontre o produto que estava buscando é possível criar esse produto com uma review
 
 <img width="449" height="1166" alt="image" src="https://github.com/user-attachments/assets/4f9cb480-8b08-46b3-ba12-8fbd4fd7ccdd" />
-
-
-# 2. Arquitetura de software
-
-WIP
-
-# 3. Padrões de projeto
-
-WIP
